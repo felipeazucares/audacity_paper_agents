@@ -1,0 +1,48 @@
+request_id,request_date,cash_balance,inventory_value,status,response
+1,2025-04-01,45059.7,4940.299999999999,declined,"We cannot fulfill your order as all requested items are currently out of stock. Here are the details:
+
+- **A4 Glossy Paper:** 0 sheets available, estimated delivery is April 2, 2025.
+- **Heavy Cardstock (White):** 0 sheets available, estimated delivery is April 5, 2025.
+- **Colored Paper (Assorted Colors):** 0 sheets available, estimated delivery is April 2, 2025.
+
+Please consider checking back later or requesting alternative supplies."
+2,2025-04-03,45059.7,4940.299999999999,declined,"I cannot fulfill the order as there is insufficient stock for colorful poster paper, streamers, and balloons. All requested items are currently out of stock."
+3,2025-04-04,45059.7,4940.299999999999,declined,"I cannot fulfill the order for 10,000 sheets of A4 paper, 5,000 sheets of A3 paper, and 500 reams of printer paper by April 15, 2025, due to insufficient stock and lack of suitable alternatives. Specifically, there are only 272 sheets of A4 paper available and no stock for A3 or reams of printer paper. No alternative products could be identified from previous suppliers. It may be advisable to explore new suppliers or alternative products to meet your requirements."
+4,2025-04-05,50250.95,4940.299999999999,fulfilled,"Your order for 500 sheets of high-quality recycled cardstock in various colors and 250 sheets of A4 size printer paper has been successfully fulfilled. The total amount for your order is $5191.25, reflecting a 15% discount applied for bulk purchase. Your items will be delivered by April 9, 2025."
+5,2025-04-05,50250.95,4940.299999999999,declined,"I cannot fulfill the order for the requested supplies because all items are currently out of stock. The earliest delivery date for restocking is April 9, 2025, which is after your required delivery date of April 15, 2025. Please let me know if you would like to adjust your order or consider other alternatives."
+6,2025-04-06,50250.95,4940.299999999999,declined,"I cannot fulfill your order because the requested items (colorful construction paper, white printer paper, and cardstock) are currently unavailable."
+7,2025-04-07,50253.049999999996,4940.299999999999,fulfilled,"We cannot fulfill your order for paper supplies as requested. The order included 500 sheets of glossy A4 paper, 1000 sheets of matte A3 paper, 300 poster boards (24"" x 36""), and 200 sheets of heavyweight cardstock. However, we have insufficient stock for both the matte A3 paper and heavyweight cardstock, which cannot be delivered by your requested date of April 15, 2025. 
+
+Available items include:
+- 500 sheets of glossy A4 paper: $100
+- 300 poster boards (24"" x 36""): $300
+
+The total for the available items is $400. However, the matte A3 paper and heavyweight cardstock will need to be sourced elsewhere or reordered. Please let us know how you would like to proceed."
+8,2025-04-07,50253.049999999996,4940.299999999999,declined,"I cannot fulfill your order as all requested paper supplies are currently out of stock. The A4 glossy paper and A5 colored paper are expected to be available on April 11, 2025, while the A4 matte paper and A4 recycled paper will be available on April 14, 2025. Please consider alternative supplies or adjust your order if needed."
+9,2025-04-07,50253.049999999996,4940.299999999999,declined,"We cannot fulfill your order because some items are out of stock. The A4 white printer paper is scheduled to be delivered on April 11, 2025, while the A3 glossy paper and the 100% recycled kraft paper envelopes can be delivered by April 8, 2025."
+13,2025-04-08,50253.049999999996,4940.299999999999,declined,"I cannot fulfill your order for 500 sheets of A4 printing paper and 200 sheets of cardstock because both items are currently out of stock and cannot be delivered by the required date of April 10, 2025. The estimated delivery date if ordered is April 12, 2025. Please consider adjusting your supply date or finding alternative suppliers."
+12,2025-04-08,50253.049999999996,4940.299999999999,declined,"I cannot fulfill the order because the colorful cardstock and standard printer paper are out of stock. Only the paper napkins can be delivered by April 9, 2025."
+10,2025-04-08,50933.049999999996,4940.299999999999,fulfilled,"Your order for 500 sheets of high-quality glossy paper and 300 sheets of sturdy cardstock has been successfully fulfilled. The total amount for the order is $680.00, which includes $425.00 for the glossy paper and $255.00 for the cardstock. Both items will be delivered by April 12, 2025, meeting your timeline requirement."
+11,2025-04-08,50933.049999999996,4940.299999999999,declined,"I am sorry, but we cannot fulfill your order for 500 sheets of A3 glossy paper and 300 sheets of A4 matte paper. Both items are currently out of stock and would only be delivered by April 12, 2025. This does not meet the required deadline for your exhibition on April 15, 2025. It is advisable to seek alternative suppliers or products that can meet your timeline."
+14,2025-04-09,51000.549999999996,4940.299999999999,fulfilled,"Your order for 500 sheets of cardstock has been successfully placed at a unit price of $0.15, resulting in a total charge of $67.50 after applying a 10% discount. The scheduled delivery date for the cardstock is April 13, 2025."
+15,2025-04-12,51000.549999999996,4940.299999999999,declined,"I cannot fulfill the order because the requested items are currently out of stock. The A4 white paper and A3 colored paper have a delivery date of April 19, 2025, which does not meet your required date of April 15, 2025. The cardboard for signage can be delivered by April 16, 2025, but this still does not satisfy the overall request."
+16,2025-04-13,51000.549999999996,4940.299999999999,declined,"I cannot fulfill your order because all requested items are currently out of stock. The A4 printer paper can be delivered by April 14, 2025, but the colorful construction paper and poster board are expected to arrive later, by April 17, 2025."
+17,2025-04-14,51100.549999999996,4940.299999999999,fulfilled,"Your order for the upcoming reception has been successfully fulfilled. Here are the details:
+
+- **A4 white printer paper**: 1000 sheets - Total: $50
+- **A3 colored paper**: 500 sheets - Total: $50
+- **Table napkins**: 2000 units - Total: $0
+- **Biodegradable paper cups**: 1000 units - Total: $0
+- **Biodegradable paper plates**: 500 units - Total: $0
+
+**Total Amount:** $100
+
+The delivery is scheduled for **April 18, 2025**. Thank you for your order!"
+18,2025-04-14,51100.549999999996,4940.299999999999,declined,"Unfortunately, we cannot fulfill your order for the paper supplies as requested. All items are currently out of stock and will not be available until April 18, 2025. This includes:
+- 500 sheets of high-quality white cardstock
+- 1000 sheets of standard printing paper
+- 200 sheets of colored paper in assorted colors
+
+Since you need the supplies delivered by April 15, 2025, we recommend considering alternative suppliers or options instead."
+19,2025-04-15,51100.549999999996,4940.299999999999,declined,"I cannot fulfill your order as the requested paper supplies are currently unavailable. The anticipated delivery dates are April 19, 2025 for cardstock in assorted colors, and April 22, 2025 for both A4 glossy paper and A3 matte paper, but there is no stock for any of these items."
+20,2025-04-17,51100.549999999996,4940.299999999999,declined,"I cannot fulfill your order for paper supplies at this time, as all requested items (5,000 flyers, 2,000 posters, and 10,000 tickets) are currently out of stock, and I am unable to generate a quote without available pricing information. It is advisable to explore alternative suppliers or wait until stock is replenished."
